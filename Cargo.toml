@@ -1,0 +1,9 @@
+[package]
+name = "laminate-verification"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "Verification rule adapters for Laminate"
+
+[dependencies]
+laminate-core = { path = "../laminate-core" }
